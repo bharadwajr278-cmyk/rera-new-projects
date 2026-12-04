@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-03T12:25:41.327136+00:00",
-  "count": 67,
+  "generated_at": "2026-12-04T17:03:46.954476+00:00",
+  "count": 68,
   "projects": [
+    {
+      "id": "HARYANA RERA::HRERA-PKL-NUH-1022-2026",
+      "source": "Haryana RERA",
+      "project_name": "SOHNA HILLS BY TEMENOS",
+      "rera_number": "HRERA-PKL-NUH-1022-2026",
+      "developer": "PREM BROTHERS INFRASTRUCTURE LLP",
+      "location": "VILLAGE SEHSOLA, TEHSIL TAORU AND DISTRICT NUH",
+      "city": "NUH",
+      "registration_date": "03-Dec-2026",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4368",
+      "first_seen_at": "2026-12-04T17:03:35.048405+00:00",
+      "sent_at": "2026-12-04T17:03:40.122132+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HARERA/GGM/1110/842/2026/82 DATED 27.11.2026",
       "source": "Haryana RERA",
