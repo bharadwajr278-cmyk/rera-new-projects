@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-04T17:03:46.954476+00:00",
-  "count": 68,
+  "generated_at": "2026-12-07T11:41:26.081353+00:00",
+  "count": 69,
   "projects": [
+    {
+      "id": "HARYANA RERA::HARERA/GGM/1100/832/2026/72 DATED 06.11.2026",
+      "source": "Haryana RERA",
+      "project_name": "SMARTWORLD SKY ARC AVENUE",
+      "rera_number": "HARERA/GGM/1100/832/2026/72 DATED 06.11.2026",
+      "developer": "RIVERDAY INFRASTRUCTURE PRIVATE LIMITED",
+      "location": "SECTOR 69",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4278",
+      "first_seen_at": "2026-12-07T11:41:20.087608+00:00",
+      "sent_at": "2026-12-07T11:41:24.813101+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HRERA-PKL-NUH-1022-2026",
       "source": "Haryana RERA",
