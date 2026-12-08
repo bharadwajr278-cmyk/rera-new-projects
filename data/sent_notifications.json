@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-07T11:41:26.081353+00:00",
-  "count": 69,
+  "generated_at": "2026-12-08T11:54:12.407149+00:00",
+  "count": 70,
   "projects": [
+    {
+      "id": "HARYANA RERA::HARERA/GGM/1106/838/2026/78 DATED 19.11.2026",
+      "source": "Haryana RERA",
+      "project_name": "L & T REALTY ARAVISTA PHASE 1",
+      "rera_number": "HARERA/GGM/1106/838/2026/78 DATED 19.11.2026",
+      "developer": "INTERNATIONAL GREEN SCAPES LTD",
+      "location": "SECTOR-86 AND 81 ,NAWADA FATE HPUR AND NAHARPUR KASAN , GURUGRAM, HARYANA",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4393",
+      "first_seen_at": "2026-12-08T11:54:06.494334+00:00",
+      "sent_at": "2026-12-08T11:54:11.167865+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HARERA/GGM/1100/832/2026/72 DATED 06.11.2026",
       "source": "Haryana RERA",
