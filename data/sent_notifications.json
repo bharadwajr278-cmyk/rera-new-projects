@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-08T11:54:12.407149+00:00",
-  "count": 70,
+  "generated_at": "2026-12-09T22:44:18.796067+00:00",
+  "count": 71,
   "projects": [
+    {
+      "id": "UP RERA::ID2197162",
+      "source": "UP RERA",
+      "project_name": "Sigma3 Avenue",
+      "rera_number": "ID2197162",
+      "developer": "GOLDENOAK DEVELOPERS LLP",
+      "location": "Gautam Buddha Nagar district (Noida, Greater Noida and Yamuna Expressway)",
+      "city": "NOIDA / GREATER NOIDA",
+      "registration_date": "Not available in district list",
+      "project_type": "Not available",
+      "official_url": "https://www.up-rera.in/View_projects.aspx",
+      "first_seen_at": "2026-12-09T22:44:16.336219+00:00",
+      "sent_at": "2026-12-09T22:44:17.792929+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HARERA/GGM/1106/838/2026/78 DATED 19.11.2026",
       "source": "Haryana RERA",
