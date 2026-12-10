@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-09T22:44:18.796067+00:00",
-  "count": 71,
+  "generated_at": "2026-12-10T11:00:24.245771+00:00",
+  "count": 73,
   "projects": [
+    {
+      "id": "HARYANA RERA::HRERA-PKL-KRL-1024-2026",
+      "source": "Haryana RERA",
+      "project_name": "RAFFLES STREET",
+      "rera_number": "HRERA-PKL-KRL-1024-2026",
+      "developer": "WHITE STONE HABITATS PRIVATE LIMITED",
+      "location": "VILLAGE SHAMGARH & GANGER SEC TOR 16 NILOKHERI TAROARI",
+      "city": "KARNAL",
+      "registration_date": "08-Dec-2026",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4115",
+      "first_seen_at": "2026-12-10T11:00:08.093309+00:00",
+      "sent_at": "2026-12-10T11:00:17.317135+00:00",
+      "attempts": 1
+    },
+    {
+      "id": "HARYANA RERA::HRERA-PKL-KRL-1023-2026",
+      "source": "Haryana RERA",
+      "project_name": "KARNAL CITY CENTRE PHASE I",
+      "rera_number": "HRERA-PKL-KRL-1023-2026",
+      "developer": "KARNAL CITY CENTRE",
+      "location": "VILLAGE BALDI SECTOR 29",
+      "city": "KARNAL",
+      "registration_date": "08-Dec-2026",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4197",
+      "first_seen_at": "2026-12-10T11:00:08.093309+00:00",
+      "sent_at": "2026-12-10T11:00:12.747093+00:00",
+      "attempts": 1
+    },
     {
       "id": "UP RERA::ID2197162",
       "source": "UP RERA",
