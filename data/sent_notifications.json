@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-10T11:00:24.245771+00:00",
-  "count": 73,
+  "generated_at": "2026-12-11T04:17:55.674976+00:00",
+  "count": 74,
   "projects": [
+    {
+      "id": "UP RERA::UPRERAPRJ800585/12/2026",
+      "source": "UP RERA",
+      "project_name": "GODREJ GOLF RESERVE",
+      "rera_number": "UPRERAPRJ800585/12/2026",
+      "developer": "Godrej Properties Limited",
+      "location": "Gautam Buddha Nagar district (Noida, Greater Noida and Yamuna Expressway)",
+      "city": "NOIDA / GREATER NOIDA",
+      "registration_date": "Not available in district list (registration number indicates 12/2026)",
+      "project_type": "Not available",
+      "official_url": "https://www.up-rera.in/View_projects.aspx",
+      "first_seen_at": "2026-12-11T04:17:53.432037+00:00",
+      "sent_at": "2026-12-11T04:17:54.743132+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HRERA-PKL-KRL-1024-2026",
       "source": "Haryana RERA",
