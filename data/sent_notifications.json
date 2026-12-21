@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-16T11:32:53.176635+00:00",
-  "count": 78,
+  "generated_at": "2026-12-21T09:40:16.025294+00:00",
+  "count": 80,
   "projects": [
+    {
+      "id": "HARYANA RERA::HARERA/GGM/1116/848/2026/88 DATED 16.12.2026",
+      "source": "Haryana RERA",
+      "project_name": "SMARTWORLD NIVARA",
+      "rera_number": "HARERA/GGM/1116/848/2026/88 DATED 16.12.2026",
+      "developer": "CASAPARK INFRAESTATE PRIVATE LIMITED",
+      "location": "SECTOR 67A",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4402",
+      "first_seen_at": "2026-12-21T09:39:55.075128+00:00",
+      "sent_at": "2026-12-21T09:40:15.404698+00:00",
+      "attempts": 1
+    },
+    {
+      "id": "HARYANA RERA::HARERA/GGM/1111/843/2026/83 DATED 10.12.2026",
+      "source": "Haryana RERA",
+      "project_name": "EXPERION EMERELLE",
+      "rera_number": "HARERA/GGM/1111/843/2026/83 DATED 10.12.2026",
+      "developer": "EXPERION DEVELOPERS PRIVATE LIMITED",
+      "location": "VILLAGE HARSARU, SECTOR 88A, GURUGRAM, HARYANA",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4426",
+      "first_seen_at": "2026-12-21T09:39:55.075128+00:00",
+      "sent_at": "2026-12-21T09:40:08.902026+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HARERA/GGM/1109/841/2026/81 DATED 25.11.2026",
       "source": "Haryana RERA",
