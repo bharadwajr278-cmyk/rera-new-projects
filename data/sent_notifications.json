@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-21T09:40:16.025294+00:00",
-  "count": 80,
+  "generated_at": "2026-12-23T15:50:37.772347+00:00",
+  "count": 82,
   "projects": [
+    {
+      "id": "UP RERA::ID2232316",
+      "source": "UP RERA",
+      "project_name": "SPRING MANOMAY",
+      "rera_number": "ID2232316",
+      "developer": "SWARNIM BUILDHOME LLP",
+      "location": "Gautam Buddha Nagar district (Noida, Greater Noida and Yamuna Expressway)",
+      "city": "NOIDA / GREATER NOIDA",
+      "registration_date": "Not available in district list",
+      "project_type": "Not available",
+      "official_url": "https://www.up-rera.in/View_projects.aspx",
+      "first_seen_at": "2026-12-23T15:50:34.783969+00:00",
+      "sent_at": "2026-12-23T15:50:37.732916+00:00",
+      "attempts": 1
+    },
+    {
+      "id": "UP RERA::UPRERAPRJ619565/12/2026",
+      "source": "UP RERA",
+      "project_name": "Eldeco Quintessence",
+      "rera_number": "UPRERAPRJ619565/12/2026",
+      "developer": "ELDECO ABODE ESTATES SOLUTIONS LIMITED",
+      "location": "Gautam Buddha Nagar district (Noida, Greater Noida and Yamuna Expressway)",
+      "city": "NOIDA / GREATER NOIDA",
+      "registration_date": "Not available in district list (registration number indicates 12/2026)",
+      "project_type": "Not available",
+      "official_url": "https://www.up-rera.in/View_projects.aspx",
+      "first_seen_at": "2026-12-23T15:50:34.783969+00:00",
+      "sent_at": "2026-12-23T15:50:36.068983+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HARERA/GGM/1116/848/2026/88 DATED 16.12.2026",
       "source": "Haryana RERA",
