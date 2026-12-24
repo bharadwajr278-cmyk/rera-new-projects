@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-23T15:50:37.772347+00:00",
-  "count": 82,
+  "generated_at": "2026-12-24T15:21:49.464413+00:00",
+  "count": 84,
   "projects": [
+    {
+      "id": "HARYANA RERA::GGM/1107/839/2026/79 DATED 19.11.2026",
+      "source": "Haryana RERA",
+      "project_name": "GARDEN RESIDENCY V",
+      "rera_number": "GGM/1107/839/2026/79 DATED 19.11.2026",
+      "developer": "RIM AND RISE DEVELOPERS LLP",
+      "location": "REVENUE ESTATE OF VILLAGE SOH NA, SECTOR 5 SOHNA",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4362",
+      "first_seen_at": "2026-12-24T15:21:25.235898+00:00",
+      "sent_at": "2026-12-24T15:21:48.424531+00:00",
+      "attempts": 1
+    },
+    {
+      "id": "HARYANA RERA::GGM/1103/835/2026/75 DATED 06.11.2026",
+      "source": "Haryana RERA",
+      "project_name": "GARDEN RESIDENCY IV",
+      "rera_number": "GGM/1103/835/2026/75 DATED 06.11.2026",
+      "developer": "RIM AND RISE DEVELOPERS LLP",
+      "location": "REVENUE ESTATE OF VILLAGE SOH NA, SECTOR 5 SOHNA",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4326",
+      "first_seen_at": "2026-12-24T15:21:25.235898+00:00",
+      "sent_at": "2026-12-24T15:21:29.962586+00:00",
+      "attempts": 1
+    },
     {
       "id": "UP RERA::ID2232316",
       "source": "UP RERA",
