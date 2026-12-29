@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-28T21:55:35.227214+00:00",
-  "count": 85,
+  "generated_at": "2026-12-29T12:42:30.002329+00:00",
+  "count": 86,
   "projects": [
+    {
+      "id": "HARYANA RERA::HARERA/GGM/1114/846/2026/86 DATED 16.12.2026",
+      "source": "Haryana RERA",
+      "project_name": "MARBELLA NORTH",
+      "rera_number": "HARERA/GGM/1114/846/2026/86 DATED 16.12.2026",
+      "developer": "EMAAR INDIA LIMITED",
+      "location": "SECTOR 66",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4299",
+      "first_seen_at": "2026-12-29T12:41:25.382234+00:00",
+      "sent_at": "2026-12-29T12:41:30.124324+00:00",
+      "attempts": 1
+    },
     {
       "id": "UP RERA::ID2268500",
       "source": "UP RERA",
