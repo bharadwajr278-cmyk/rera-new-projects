@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-29T12:42:30.002329+00:00",
-  "count": 86,
+  "generated_at": "2026-12-30T16:29:10.865591+00:00",
+  "count": 88,
   "projects": [
+    {
+      "id": "HARYANA RERA::GGM/1115/847/2026/87 DATED 16.12.2026",
+      "source": "Haryana RERA",
+      "project_name": "MARBELLA WEST",
+      "rera_number": "GGM/1115/847/2026/87 DATED 16.12.2026",
+      "developer": "EMAAR INDIA LIMITED",
+      "location": "REVENUE ESTATE, VILLAGE-MAIDA WAS, SECTOR 65 AND 66, GURUGRAM-MANESAR URBAN COMPLEX, HARYANA",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4312",
+      "first_seen_at": "2026-12-30T16:28:59.198594+00:00",
+      "sent_at": "2026-12-30T16:29:10.539096+00:00",
+      "attempts": 1
+    },
+    {
+      "id": "HARYANA RERA::GGM/1083/815/2026/55 DATED 19.08.2026",
+      "source": "Haryana RERA",
+      "project_name": "ASHIANA AAROHAM PHASE III",
+      "rera_number": "GGM/1083/815/2026/55 DATED 19.08.2026",
+      "developer": "ASHIANA HOUSING LIMITED",
+      "location": "REVENUE ESTATE OF VILLAGE- HS IIDC PLOT NO GH-04 SECTOR 80 IMT MANESAR GURUGRAM HARYANA",
+      "city": "GURUGRAM",
+      "registration_date": "Not available",
+      "project_type": "Not available",
+      "official_url": "https://haryanarera.gov.in/view_project/searchprojectDetail/4162",
+      "first_seen_at": "2026-12-30T16:28:59.198594+00:00",
+      "sent_at": "2026-12-30T16:29:04.308000+00:00",
+      "attempts": 1
+    },
     {
       "id": "HARYANA RERA::HARERA/GGM/1114/846/2026/86 DATED 16.12.2026",
       "source": "Haryana RERA",
